@@ -104,3 +104,13 @@ address { font-style: normal; }
   .portrait-arrow { display: none; }
   .portrait-hero .actions { gap: .7rem 1rem; }
 }
+.team-banner { width: min(100%, 31rem); margin: 0 auto clamp(2rem, 5vw, 3.5rem); }
+.team-circle { position: relative; aspect-ratio: 1; border-radius: 50%; overflow: hidden; background: linear-gradient(#8b8a8d, #6e7074 55%, #4a4b4f); box-shadow: 0 0 0 clamp(3px, .9vw, 5px) var(--gold), 0 0 0 clamp(9px, 2.2vw, 14px) var(--dark), 0 0 0 clamp(10px, 2.4vw, 15px) rgba(226, 191, 121, .45); }
+.team-circle > img { position: absolute; left: -17%; bottom: 9%; width: 134%; max-width: none; height: auto; aspect-ratio: 1200 / 797; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 8%, #000 80%, transparent 100%); mask-image: linear-gradient(to bottom, transparent 0, #000 8%, #000 80%, transparent 100%); }
+.team-circle-scrim { position: absolute; inset: 0; background: linear-gradient(to top, rgba(12, 12, 10, .96) 0, rgba(12, 12, 10, .82) 20%, rgba(12, 12, 10, .4) 36%, transparent 52%); pointer-events: none; }
+.team-circle-brand { position: absolute; left: 0; right: 0; bottom: 7%; width: fit-content; margin-inline: auto; flex-direction: column; align-items: center; gap: .1rem; }
+.team-circle-brand .wordmark-logo { width: clamp(9.5rem, 52%, 14.5rem); }
+.team-circle-brand .wordmark-compass { padding-bottom: 0; font-size: clamp(.85rem, 2.6vw, 1.1rem); letter-spacing: .3em; text-transform: uppercase; }
+.team-intro { max-width: 36rem; margin: 0 auto clamp(1.5rem, 3.5vw, 2.25rem); text-align: center; }
+.team-intro h2 { margin: 0 0 .4rem; font: 400 clamp(1.7rem, 3.6vw, 2.35rem)/1.15 var(--serif); color: var(--paper); }
+.team-intro p { margin: 0; color: var(--gold); font-size: clamp(.9rem, 1.8vw, 1rem); }
