@@ -104,3 +104,5 @@ address { font-style: normal; }
   .portrait-arrow { display: none; }
   .portrait-hero .actions { gap: .7rem 1rem; }
 }
+.team-banner { margin: 0 0 clamp(.55rem, 2vw, 1.5rem); border: 1px solid #514939; background: #21201a; }
+.team-banner img { width: 100%; height: auto; aspect-ratio: 1200 / 797; object-fit: cover; }
